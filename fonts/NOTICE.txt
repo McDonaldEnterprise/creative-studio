@@ -1,0 +1,7 @@
+Anton-Regular.ttf
+Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
+Licensed under the SIL Open Font License, Version 1.1. See OFL.txt.
+
+JetBrainsMono-Regular.ttf
+Copyright 2020 JetBrains s.r.o.
+Licensed under the Apache License, Version 2.0. See JetBrainsMono-Apache-2.0.txt.

@@ -1,0 +1,27 @@
+{
+  "name": "creative-studio",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "predev": "node scripts/unpack.mjs",
+    "prebuild": "node scripts/unpack.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "unpack": "node scripts/unpack.mjs",
+    "placeholders": "python3 scripts/make_placeholders.py"
+  },
+  "dependencies": {
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}

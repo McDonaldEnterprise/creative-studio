@@ -1,0 +1,74 @@
+[
+  {
+    "id": "frame-01",
+    "title": "Hall",
+    "alt": "Placeholder graphic. White field, cyan grid, corner brackets, and the word HALL.",
+    "src": "/media/art/frame-01.png",
+    "width": 900,
+    "height": 1200,
+    "placeholder": true
+  },
+  {
+    "id": "frame-02",
+    "title": "Grid",
+    "alt": "Placeholder graphic. White field, cyan grid, corner brackets, and the word GRID.",
+    "src": "/media/art/frame-02.png",
+    "width": 1200,
+    "height": 1200,
+    "placeholder": true
+  },
+  {
+    "id": "frame-03",
+    "title": "Field",
+    "alt": "Placeholder graphic. White field, cyan grid, corner brackets, and the word FIELD.",
+    "src": "/media/art/frame-03.png",
+    "width": 800,
+    "height": 1280,
+    "placeholder": true
+  },
+  {
+    "id": "frame-04",
+    "title": "Wide",
+    "alt": "Placeholder graphic. Wide white field, cyan grid, corner brackets, and the word WIDE.",
+    "src": "/media/art/frame-04.png",
+    "width": 1600,
+    "height": 900,
+    "placeholder": true
+  },
+  {
+    "id": "frame-05",
+    "title": "Signal",
+    "alt": "Placeholder graphic. White field, cyan grid, corner brackets, and the word SIGNAL.",
+    "src": "/media/art/frame-05.png",
+    "width": 960,
+    "height": 1280,
+    "placeholder": true
+  },
+  {
+    "id": "frame-06",
+    "title": "Open",
+    "alt": "Placeholder graphic. White field, cyan grid, corner brackets, and the word OPEN.",
+    "src": "/media/art/frame-06.png",
+    "width": 1000,
+    "height": 1400,
+    "placeholder": true
+  },
+  {
+    "id": "frame-07",
+    "title": "Color",
+    "alt": "Placeholder graphic. Wide white field, cyan grid, corner brackets, and the word COLOR.",
+    "src": "/media/art/frame-07.png",
+    "width": 1400,
+    "height": 1000,
+    "placeholder": true
+  },
+  {
+    "id": "frame-08",
+    "title": "Studio",
+    "alt": "Placeholder graphic. Square white field, cyan grid, corner brackets, and the word STUDIO.",
+    "src": "/media/art/frame-08.png",
+    "width": 1000,
+    "height": 1000,
+    "placeholder": true
+  }
+]

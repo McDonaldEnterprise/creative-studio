@@ -1,0 +1,42 @@
+[
+  {
+    "id": "hall-vertical",
+    "title": "Hall test",
+    "caption": "[Placeholder] Vertical 9:16 piece.",
+    "orientation": "portrait",
+    "kind": "file",
+    "src": "/media/video/hall-vertical.mp4",
+    "poster": "/media/posters/hall-vertical.png",
+    "placeholder": true
+  },
+  {
+    "id": "grid-vertical",
+    "title": "Grid test",
+    "caption": "[Placeholder] Vertical 9:16 piece.",
+    "orientation": "portrait",
+    "kind": "file",
+    "src": "/media/video/grid-vertical.mp4",
+    "poster": "/media/posters/grid-vertical.png",
+    "placeholder": true
+  },
+  {
+    "id": "corridor-wide",
+    "title": "Corridor test",
+    "caption": "[Placeholder] Horizontal 16:9 piece.",
+    "orientation": "landscape",
+    "kind": "file",
+    "src": "/media/video/corridor-wide.mp4",
+    "poster": "/media/posters/corridor-wide.png",
+    "placeholder": true
+  },
+  {
+    "id": "signal-wide",
+    "title": "Signal test",
+    "caption": "[Placeholder] Horizontal 16:9 piece.",
+    "orientation": "landscape",
+    "kind": "file",
+    "src": "/media/video/signal-wide.mp4",
+    "poster": "/media/posters/signal-wide.png",
+    "placeholder": true
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "signal-01",
+    "title": "Placeholder signal 01",
+    "src": "/media/audio/signal-01.m4a",
+    "placeholder": true
+  },
+  {
+    "id": "signal-02",
+    "title": "Placeholder signal 02",
+    "src": "/media/audio/signal-02.m4a",
+    "placeholder": true
+  },
+  {
+    "id": "signal-03",
+    "title": "Placeholder signal 03",
+    "src": "/media/audio/signal-03.m4a",
+    "placeholder": true
+  }
+]

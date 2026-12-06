@@ -1,0 +1,41 @@
+{
+  "brandName": "Your Studio",
+  "logoText": "Your Studio",
+  "tagline": "AI images, video, art, and music.",
+  "kicker": "Creative studio",
+  "legalName": "McDonald Enterprise LLC",
+  "domain": "mcdonald-enterprise.com",
+  "contactEmail": "",
+  "sections": {
+    "video": {
+      "nav": "Video",
+      "title": "Video",
+      "text": "Vertical and horizontal pieces. They play on this page."
+    },
+    "art": {
+      "nav": "Art",
+      "title": "Images and art",
+      "text": "Stills and artwork. Open one to see it larger."
+    },
+    "music": {
+      "nav": "Music",
+      "title": "Music",
+      "text": "Tracks play here on the page."
+    },
+    "clients": {
+      "nav": "Clients",
+      "title": "Client work",
+      "text": "Projects made for clients."
+    },
+    "services": {
+      "nav": "Services",
+      "title": "Services",
+      "text": "What you can hire the studio to make."
+    },
+    "contact": {
+      "nav": "Contact",
+      "title": "Contact",
+      "text": "Tell the studio what you want made."
+    }
+  }
+}

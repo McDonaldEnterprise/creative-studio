@@ -1,0 +1,15 @@
+node_modules
+.next
+fonts/*.ttf
+public/media/**/*.png
+public/media/**/*.mp4
+public/media/**/*.m4a
+out
+build
+.vercel
+.env
+.env*.local
+*.log
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store

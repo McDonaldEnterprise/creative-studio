@@ -1,0 +1,23 @@
+{
+  "fonts/Anton-Regular.ttf": "fonts__Anton-Regular.ttf.b64",
+  "fonts/JetBrainsMono-Regular.ttf": "fonts__JetBrainsMono-Regular.ttf.b64",
+  "public/media/art/frame-01.png": "public__media__art__frame-01.png.b64",
+  "public/media/art/frame-02.png": "public__media__art__frame-02.png.b64",
+  "public/media/art/frame-03.png": "public__media__art__frame-03.png.b64",
+  "public/media/art/frame-04.png": "public__media__art__frame-04.png.b64",
+  "public/media/art/frame-05.png": "public__media__art__frame-05.png.b64",
+  "public/media/art/frame-06.png": "public__media__art__frame-06.png.b64",
+  "public/media/art/frame-07.png": "public__media__art__frame-07.png.b64",
+  "public/media/art/frame-08.png": "public__media__art__frame-08.png.b64",
+  "public/media/posters/corridor-wide.png": "public__media__posters__corridor-wide.png.b64",
+  "public/media/posters/grid-vertical.png": "public__media__posters__grid-vertical.png.b64",
+  "public/media/posters/hall-vertical.png": "public__media__posters__hall-vertical.png.b64",
+  "public/media/posters/signal-wide.png": "public__media__posters__signal-wide.png.b64",
+  "public/media/video/corridor-wide.mp4": "public__media__video__corridor-wide.mp4.b64",
+  "public/media/video/grid-vertical.mp4": "public__media__video__grid-vertical.mp4.b64",
+  "public/media/video/hall-vertical.mp4": "public__media__video__hall-vertical.mp4.b64",
+  "public/media/video/signal-wide.mp4": "public__media__video__signal-wide.mp4.b64",
+  "public/media/audio/signal-01.m4a": "public__media__audio__signal-01.m4a.b64",
+  "public/media/audio/signal-02.m4a": "public__media__audio__signal-02.m4a.b64",
+  "public/media/audio/signal-03.m4a": "public__media__audio__signal-03.m4a.b64"
+}

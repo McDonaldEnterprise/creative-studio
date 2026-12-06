@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ai-music-videos",
+    "name": "AI music videos",
+    "summary": "A video built around a song. Concept, pictures, and a cut you can post.",
+    "price": "$TBD",
+    "priceNote": "Placeholder price"
+  },
+  {
+    "id": "ai-image-art",
+    "name": "AI image and art",
+    "summary": "Stills, a series, or artwork for a cover, a post, or print.",
+    "price": "$TBD",
+    "priceNote": "Placeholder price"
+  },
+  {
+    "id": "ai-video-ads",
+    "name": "AI video ads",
+    "summary": "A short ad for a product, a class, or a launch.",
+    "price": "$TBD",
+    "priceNote": "Placeholder price"
+  },
+  {
+    "id": "ai-music",
+    "name": "AI music",
+    "summary": "An original track or a sketch made with AI tools.",
+    "price": "$TBD",
+    "priceNote": "Placeholder price"
+  }
+]
